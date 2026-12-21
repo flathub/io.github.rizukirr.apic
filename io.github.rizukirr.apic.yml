@@ -29,6 +29,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/rizukirr/apic.git
-        tag: v1.2.1
-        commit: de39722a4afea10d0e3e0388d3fd6e8b91afbf0c
+        tag: v1.4.0
+        commit: b16af12e86906fdc3032fd821971661b8a23788e
       - cargo-sources.json
